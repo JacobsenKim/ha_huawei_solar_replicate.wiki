@@ -1,0 +1,1 @@
+Latest [Release](https://github.com/JacobsenKim/ha_huawei_solar_replicate/releases)
