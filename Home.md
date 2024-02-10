@@ -1,5 +1,7 @@
 # Welcome to the ha_huawei_solar_replicate wiki!
 
 
-Look at the right for How2 --->>>
+Look at the right side for How2 --->>>
+
+Latest [Release](https://github.com/JacobsenKim/ha_huawei_solar_replicate/releases)
 
