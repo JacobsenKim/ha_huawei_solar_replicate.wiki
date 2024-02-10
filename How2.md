@@ -3,8 +3,6 @@
 
 Replica power sensor, read source, from target to show on target Home Assistant instance.
 
-![Skærmbillede fra 2024-02-10 13-59-57](https://github.com/JacobsenKim/ha_huawei_solar_replicate/assets/157890151/6e724672-a1ef-4ccc-bccf-c957d651e05e)
-
 Testet on:
 HAOS = 11.4 # HAC = 2024.1.3
 
@@ -53,3 +51,47 @@ In "configuration.yaml" add:
 
 
 Then Restart Home Assistant.
+
+
+
+# Lovelance card:
+
+![Skærmbillede fra 2024-02-10 13-59-57](https://github.com/JacobsenKim/ha_huawei_solar_replicate/assets/157890151/6e724672-a1ef-4ccc-bccf-c957d651e05e)
+
+
+    type: entities
+
+    entities:
+
+      - entity: sensor.battery_charge_discharge_power
+
+      - entity: sensor.battery_day_charge
+
+      - entity: sensor.battery_day_discharge
+
+      - entity: sensor.battery_state_of_capacity
+
+      - entity: sensor.inverter_active_power
+
+      - entity: sensor.inverter_daily_yield
+
+      - entity: sensor.inverter_input_power
+
+      - entity: sensor.inverter_input_power_2
+
+      - entity: sensor.power_meter_active_power
+
+      - entity: sensor.power_meter_consumption
+
+      - entity: sensor.power_meter_exported
+
+    title: Huawei Solar Replicate Sensor
+
+    view_layout:
+
+      position: main
+
+    show_header_toggle: false
+
+    state_color: true
+
