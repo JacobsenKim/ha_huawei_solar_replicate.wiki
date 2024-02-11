@@ -12,19 +12,15 @@ HAOS = 11.5 # HAC = 2024.2.1
 
 # On source HA: #
 
- Ensure the following:
+ Ensure the following 2 things:
 
- The correct IP address of your source Home Assistant instance.
+1) The correct IP address of your source Home Assistant instance.
 
- Replace "YOUR_LONG_LIVED_ACCESS_TOKEN" in Target HA, with your actual long-lived access token from the source.
+2) Create new Token "YOUR_LONG_LIVED_ACCESS_TOKEN"
 
+ Token Name: huawei solar replicate
 
 # You’ll find this token-menu when you click your username on the lower left corner in HA. #
-
-Create new Token
-
-Token Name: huawei solar replicate
-
 
 # On target HA: 
 
