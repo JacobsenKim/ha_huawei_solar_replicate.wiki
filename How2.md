@@ -12,11 +12,13 @@ HAOS = 11.5 # HAC = 2024.2.1
 
 # On source HA: #
 
- Ensure the following 2 things:
+ Ensure the following 3 things:
 
-1) The correct IP address of your source Home Assistant instance.
+  1) Huawei Solar integrationen is running.
 
-2) Create new Token "YOUR_LONG_LIVED_ACCESS_TOKEN"
+  2) The correct IP address of your source Home Assistant instance.
+
+  3) Create new Token "YOUR_LONG_LIVED_ACCESS_TOKEN"
 
  Token Name: huawei solar replicate
 
