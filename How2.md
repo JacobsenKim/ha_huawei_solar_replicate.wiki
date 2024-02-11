@@ -36,7 +36,7 @@ Source IP: 192.168.10.24
 
 Source Token: YOUR_LONG_LIVED_ACCESS_TOKEN
 
-Once you've verified these details and insert youre IP and Token to huawei_solar_replicate_target.yaml, this setup should work as intended.
+Once you've replaced with your Source IP and Token in huawei_solar_replicate_target.yaml, and verified these details, this setup should work as intended.
 
 
 In "configuration.yaml" add:
