@@ -24,31 +24,36 @@ HAOS = 11.5 # HAC = 2024.2.1
 
 # You’ll find this token-menu when you click your username on the lower left corner in HA. #
 
-# On target HA: 
+# On target HA:
 
-Copy this file "huawei_solar_replicate_target.yaml" to target Home Assistant instance "packages" folder, if you dont have "packages" folder one need to create "packages" folder.
+There is 5 steps to do on target:
 
-Then open packages/huawei_solar_replicate_target.yaml
+1) Copy this file "huawei_solar_replicate_target.yaml" to target Home Assistant instance "packages" folder, if you dont have "packages" folder one need to create "packages" folder.
+
+2) Then open packages/huawei_solar_replicate_target.yaml
 
 # Use the "search" and replace in HA file editor, here are what to search for.
 
-Source IP: 192.168.10.24
+- Source IP: 192.168.10.24
 
-Source Token: YOUR_LONG_LIVED_ACCESS_TOKEN
+- Source Token: YOUR_LONG_LIVED_ACCESS_TOKEN
 
 Once you've replaced with your Source IP and Token in huawei_solar_replicate_target.yaml, and verified these details, this setup should work as intended.
 
+3) In "configuration.yaml" add:
 
-In "configuration.yaml" add:
+```
+homeassistant:
+```
+```
+    huawei_solar_replicate: !include packages/huawei_solar_replicate_target.yaml
+```
 
-    homeassistant:
-#
 
-        huawei_solar_replicate: !include packages/huawei_solar_replicate_target.yaml
+4) Then save and restart Home Assistant.
 
 
-Then save and restart Home Assistant.
-
+5) Add Lovelance card
 
 
 # Lovelance card:
