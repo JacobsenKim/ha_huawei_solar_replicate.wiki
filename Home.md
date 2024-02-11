@@ -1,7 +1,7 @@
 # Welcome to the ha_huawei_solar_replicate wiki!
 
 
-Look at the right side for How2 --->>>
+Look at the right side for [How2](https://github.com/JacobsenKim/ha_huawei_solar_replicate/wiki/How2) --->>>
 
 #
 # Replica sensors =
