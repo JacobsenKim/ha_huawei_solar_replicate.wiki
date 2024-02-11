@@ -1,7 +1,3 @@
-This page need an update
-
-
-
 # In /developer-tools/template one can see the value off all sensors.
 
  huawei_solar_replicate_target
