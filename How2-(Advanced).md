@@ -2,7 +2,7 @@
 
 Yes you can do this, here is how2.
 
-###################################################################################################
+# !!! Always make sure to back up everything before you begin !!!
 
  !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING
 
@@ -11,8 +11,6 @@ Yes you can do this, here is how2.
  !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING !!! WARNING
 
  # If install on top of huawei solar, sensors will look like this
-
-###################################################################################################
 
  - 'sensor.inverter_input_power_2'
  - 'sensor.inverter_input_power_2_2'
@@ -31,7 +29,9 @@ Yes you can do this, here is how2.
  If you deaktivate huawei solar, and want to get Energy dash to work 100% you need to turn off price, delete the 3 sensors listet here below, then restart and setup this package then add price in Energy dash.
 
  sensor.power_meter_exported_compensation
+
  sensor.power_meter_consumption_cost
+
  sensor.power_meter_exported
 
 # Solution:
