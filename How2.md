@@ -26,11 +26,11 @@ HAOS = 11.5 # HAC = 2024.2.1
 
 # On target HA:
 
-There is 5 steps to do on target:
+Only 5 steps to do on target:
 
-1) Copy this file "huawei_solar_replicate_target.yaml" to target Home Assistant instance "packages" folder, if you dont have "packages" folder one need to create "packages" folder.
+1) Copy this file "packages/huawei_solar_replicate_target.yaml" to target Home Assistant instance "packages" folder, if you dont have "packages" folder, one need to create "packages" folder.
 
-2) Then open packages/huawei_solar_replicate_target.yaml
+2) Open "packages/huawei_solar_replicate_target.yaml" in file editor.
 
 # Use the "search" and replace in HA file editor, here are what to search for.
 
@@ -46,6 +46,7 @@ Once you've replaced with your Source IP and Token in huawei_solar_replicate_tar
 homeassistant:
 ```
 ```
+  packages:
     huawei_solar_replicate: !include packages/huawei_solar_replicate_target.yaml
 ```
 
