@@ -50,6 +50,8 @@ homeassistant:
     huawei_solar_replicate: !include packages/huawei_solar_replicate_target.yaml
 ```
 
+![Skærmbillede fra 2024-02-12 00-01-12](https://github.com/JacobsenKim/ha_huawei_solar_replicate/assets/157890151/0d150faa-363f-4781-ac6a-b1e8a8febadb)
+
 
 4) Then save and restart Home Assistant.
 
