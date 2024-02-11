@@ -6,6 +6,10 @@ Look at the right side for How2 --->>>
 #
 # Replica sensors =
 
+
+All sensors update every 5 sec. exept sensor.battery_state_of_capacity it update every 30 sec.
+
+
  sensor.inverter_input_power (from the Huawei Solar integration)
 
  sensor.inverter_input_power_2 (from the Huawei Solar integration)
