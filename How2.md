@@ -16,7 +16,7 @@ HAOS = 11.5 # HAC = 2024.2.1
 
  The correct IP address of your source Home Assistant instance.
 
- Replace "YOUR_LONG_LIVED_ACCESS_TOKEN" from source HA, with your actual long-lived access token from the source.
+ Replace "YOUR_LONG_LIVED_ACCESS_TOKEN" in Target HA, with your actual long-lived access token from the source.
 
 
 # You’ll find this token-menu when you click your username on the lower left corner in HA. #
