@@ -47,7 +47,7 @@ In "configuration.yaml" add:
         huawei_solar_replicate: !include packages/huawei_solar_replicate_target.yaml
 
 
-Then Restart Home Assistant.
+Then save and restart Home Assistant.
 
 
 
