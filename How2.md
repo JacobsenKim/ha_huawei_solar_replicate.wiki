@@ -14,7 +14,7 @@ HAOS = 11.5 # HAC = 2024.2.1
 
  Ensure the following 3 things:
 
-  1) Huawei Solar integrationen is running.
+  1) [Huawei Solar integrationen](https://github.com/wlcrs/huawei_solar) is running.
 
   2) The correct IP address of your source Home Assistant instance.
 
@@ -22,7 +22,11 @@ HAOS = 11.5 # HAC = 2024.2.1
 
  Token Name: huawei solar replicate
 
-# You’ll find this token-menu when you click your username on the lower left corner in HA. #
+# You’ll find the token-menu here:
+
+Click on your username on the lower left corner in HA, then in the top, click on `security` scroll down to the bottom. 
+
+http://homeassistant:8123/profile/security
 
 # On target HA:
 
